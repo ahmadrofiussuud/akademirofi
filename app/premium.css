@@ -92,3 +92,14 @@
 .premium-other-heading p{font-size:13px;color:#b8c7d1;margin:0}
 .premium-other-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
 @media(max-width:850px){.premium-other-grid{grid-template-columns:1fr}}
+
+/* Protected low-resolution thumbnail supplied for the BMC product. */
+.actual-bmc-preview{position:relative;overflow:hidden;background:#193441;padding:0!important}
+.actual-bmc-preview img{width:100%;height:100%;object-fit:cover;filter:blur(3px) brightness(.66);transform:scale(1.05);pointer-events:none;user-select:none}
+.actual-bmc-preview>span{position:absolute;inset:0;display:grid;place-items:center;color:#fff2cc;font-size:14px;font-weight:800;letter-spacing:4px;text-shadow:0 2px 14px #001a29}
+.blurred-preview-grid .actual-bmc-preview{height:330px}
+.blurred-preview-grid .actual-bmc-preview img{filter:blur(7px) brightness(.62);transform:scale(1.16)}
+.blurred-preview-grid .actual-bmc-preview>span{font-size:30px;opacity:.7;transform:rotate(-24deg)}
+.blurred-preview-grid .preview-variant-1 img{object-position:center;transform:scale(1.4)}
+.blurred-preview-grid .preview-variant-2 img{object-position:right center;transform:scale(1.55)}
+@media(max-width:850px){.blurred-preview-grid .actual-bmc-preview{height:270px}}
