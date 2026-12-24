@@ -45,7 +45,7 @@
 .template-preview-heading>p{max-width:430px;color:#b8c7d1;line-height:1.75;font-size:13px}
 .blurred-preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .blurred-preview-grid article{border:1px solid #ffffff1c;background:#ffffff04;padding:16px}
-.preview-document{height:330px;background:#e9e2d0;color:#273e48;padding:34px;position:relative;overflow:hidden;filter:blur(4px);user-select:none}
+.preview-document{height:330px;background:#e9e2d0;color:#273e48;padding:34px;position:relative;overflow:hidden;filter:blur(2px);user-select:none}
 .preview-document:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 45px,#002b4212 45px 47px)}
 .preview-document>span{display:block;width:55%;height:18px;background:#314854;margin-bottom:25px}
 .preview-document>span:nth-of-type(2){width:85%;height:7px;opacity:.55}
@@ -69,7 +69,7 @@
 .premium-card .product-art-link:hover{transform:none;outline:1px solid #e9c77b}
 .product-preview{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;height:185px;background:#123e50;border:1px solid #e9c77b30;isolation:isolate}
 .mock-canvas{background:#314e58}.mock-finance{background:#294d46}.mock-pitch{background:#374759}.mock-qa{background:#4b4c48}
-.mock-sheet{width:80%;height:82%;overflow:hidden;background:#f3efdf;padding:12px;box-shadow:0 10px 28px #0005;transform:rotate(-2deg);filter:blur(1.8px);pointer-events:none;user-select:none}
+.mock-sheet{width:80%;height:82%;overflow:hidden;background:#f3efdf;padding:12px;box-shadow:0 10px 28px #0005;transform:rotate(-2deg);filter:blur(0.8px);pointer-events:none;user-select:none}
 .mock-top{display:flex;gap:3px;border-bottom:1px solid #52647055;padding-bottom:6px;margin-bottom:10px}.mock-top i{width:5px;height:5px;background:#7c9295;border-radius:50%}
 .mock-heading{height:10px;background:#23475a;width:60%;margin-bottom:7px}.mock-subheading{height:4px;background:#a49b7f;width:43%;margin-bottom:12px}
 .mock-data-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:2px}.mock-data-grid>div{background:#bfced1;height:24px;padding:4px;display:grid;gap:3px}.mock-data-grid i{display:block;height:3px;background:#839799;width:80%}
@@ -82,7 +82,7 @@
 .mock-qa .mock-doc-layout>div{border:0;border-left:4px solid #b99c59;background:#e2ded1}
 .mock-pitch .mock-sheet{background:#e1d5b8}.mock-pitch-layout{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mock-pitch-layout>div:first-child{background:#23475a;padding:9px}.mock-pitch-layout .mock-lines i{background:#e5d6ad}
 .mock-watermark{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;letter-spacing:1px;color:#fff;font-size:clamp(10px,1vw,13px);text-shadow:0 1px 4px #000;background:#00233730;pointer-events:none}
-.blurred-preview-grid .product-preview{height:230px}.blurred-preview-grid .mock-sheet{width:86%;height:83%;padding:18px;filter:blur(2.4px)}.mock-variant-1 .mock-sheet{transform:rotate(1deg)}.mock-variant-2 .mock-sheet{transform:rotate(0deg);background:#e5e8dc}.mock-variant-2 .mock-heading{width:42%}.mock-variant-1 .mock-data-grid>div:nth-child(3n){background:#bba56d}.mock-variant-2 .mock-chart i{background:#507f75}.mock-variant-1 .mock-pitch-layout{grid-template-columns:2fr 1fr}
+.blurred-preview-grid .product-preview{height:230px}.blurred-preview-grid .mock-sheet{width:86%;height:83%;padding:18px;filter:blur(1.2px)}.mock-variant-1 .mock-sheet{transform:rotate(1deg)}.mock-variant-2 .mock-sheet{transform:rotate(0deg);background:#e5e8dc}.mock-variant-2 .mock-heading{width:42%}.mock-variant-1 .mock-data-grid>div:nth-child(3n){background:#bba56d}.mock-variant-2 .mock-chart i{background:#507f75}.mock-variant-1 .mock-pitch-layout{grid-template-columns:2fr 1fr}
 .premium-card .product-art-link:focus-visible,.premium-card button:focus-visible{outline:2px solid #e9c77b;outline-offset:3px}
 .template-detail-hero h1{font-size:clamp(40px,6vw,77px);overflow-wrap:anywhere}.template-final-cta button{max-width:100%;white-space:normal;text-align:center}
 @media(min-width:851px) and (max-width:1100px){.premium-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -95,10 +95,10 @@
 
 /* Protected low-resolution thumbnail supplied for the BMC product. */
 .actual-bmc-preview{position:relative;overflow:hidden;background:#193441;padding:0!important}
-.actual-bmc-preview img{width:100%;height:100%;object-fit:cover;filter:blur(3px) brightness(.66);transform:scale(1.05);pointer-events:none;user-select:none}
+.actual-bmc-preview img{width:100%;height:100%;object-fit:cover;filter:blur(0.8px) brightness(.85);transform:scale(1.05);pointer-events:none;user-select:none}
 .actual-bmc-preview>span{position:absolute;inset:0;display:grid;place-items:center;color:#fff2cc;font-size:14px;font-weight:800;letter-spacing:4px;text-shadow:0 2px 14px #001a29}
 .blurred-preview-grid .actual-bmc-preview{height:330px}
-.blurred-preview-grid .actual-bmc-preview img{filter:blur(7px) brightness(.62);transform:scale(1.16)}
+.blurred-preview-grid .actual-bmc-preview img{filter:blur(2.5px) brightness(.88);transform:scale(1.16)}
 .blurred-preview-grid .actual-bmc-preview>span{font-size:30px;opacity:.7;transform:rotate(-24deg)}
 .blurred-preview-grid .preview-variant-1 img{object-position:center;transform:scale(1.4)}
 .blurred-preview-grid .preview-variant-2 img{object-position:right center;transform:scale(1.55)}
