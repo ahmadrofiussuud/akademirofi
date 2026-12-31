@@ -6,3 +6,29 @@
 @media(max-width:760px){.cinematic-copy .journey{margin-top:24px;padding:18px 36px}}
 @media(max-width:760px) and (max-height:700px){.cinematic-copy{padding:105px 20px 80px}.cinematic-copy h1{font-size:48px;margin:24px 0 18px}.cinematic-copy p{font-size:13px;line-height:1.75}.cinematic-copy .hero-caption{margin-top:30px}.cinematic-copy .journey{margin-top:22px}}
 @media(max-width:380px){.landing-shell header nav{gap:6px}.landing-shell header nav button{white-space:nowrap;padding:10px;font-size:11px}.landing-shell header .brand{font-size:26px}}
+
+/* Compact navigation on phones and tablets; desktop layout is unchanged. */
+.mobile-header-controls{display:none}
+@media(max-width:960px){
+  .landing-shell header,.app-shell header{height:72px;padding:0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));gap:12px}
+  .app-shell header{position:relative;z-index:10}
+  .landing-shell header .brand,.app-shell header .brand{font-size:clamp(24px,7vw,29px);white-space:nowrap;flex-shrink:0}
+  .mobile-header-controls{display:flex;align-items:center;gap:8px;flex-shrink:0;margin-left:auto}
+  .mobile-header-cta,.mobile-nav-toggle{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff40;border-radius:7px;color:#fff;background:#002337cc}
+  .mobile-header-cta{padding:0 12px;font-size:12px;font-weight:600;white-space:nowrap}
+  .mobile-nav-toggle{width:44px;flex-shrink:0;padding:0}
+  .landing-shell header .site-nav,.app-shell header .site-nav{display:none;position:absolute;top:calc(100% - 4px);left:16px;right:16px;z-index:20;max-height:calc(100dvh - 90px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:6px;padding:12px;border:1px solid #ffffff36;background:#002b42;box-shadow:0 16px 32px #00131f66;border-radius:8px}
+  .landing-shell header .site-nav.nav-open,.app-shell header .site-nav.nav-open{display:flex}
+  .site-nav>a{display:flex;align-items:center;min-height:44px;padding:0 12px;font-size:14px}
+  .landing-shell header .site-nav button,.app-shell header .site-nav button{min-height:44px;padding:10px 12px;font-size:14px;white-space:normal}
+  .site-nav>a:hover{background:#ffffff0d}
+  .header-right{min-width:0;gap:8px}
+  .header-right .mode{display:none}
+  .header-right .account-link{min-width:0;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+@media(max-width:340px){
+  .mobile-header-controls{gap:6px}
+  .mobile-header-cta{padding:0 8px;font-size:11px}
+  .landing-shell header,.app-shell header{gap:8px;padding-right:12px;padding-left:12px}
+  .landing-shell header .brand,.app-shell header .brand{font-size:24px}
+}
